@@ -1,0 +1,5 @@
+{
+  "framework": null,
+  "buildCommand": "pip install -r requirements.txt && flet publish main.py --distpath dist",
+  "outputDirectory": "dist"
+}
